@@ -6,7 +6,7 @@ The library is based on the already existing http library and holds a wrapping s
 
 Config parameters are similar to the ones which already exist in the http library (e.g timeouts). An example request would look like this:
 
-`dmsg-http.Client{pubKey: "23324234", timeout: "30s"}
-client.Request(<request body goes here>)`
+- `dmsg-http.Client{pubKey: "23324234", timeout: "30s"}`
+- `client.Request(<request body goes here>)`
 
 We will also provide at least one working example of a webserver/client communicating successful via this library.
